@@ -110,10 +110,20 @@ const dados = {
   projetos: [
     {
       ano: "2026 — Atual",
+      titulo: "Trabalho de Conclusão de Curso - Gabis: Um Ambiente de Recrutamento Simulado para Estudo de Prompt Injection e Exposição de Dados",
+      descricao: "Projeto de TCC desenvolvido com o objetivo de criar um ambiente de recrutamento fictício para estudo de Prompt Injection e Exposição de Dados. Claude foi utilizado para auxiliar na criação do projeto. Ollama + Llama foi ultizado para ser a Gabis e Nemo Guardrails + Qwen foi o juiz para o estudo de Prompt Injection e Exposição de Dados, LLMs rodados localmente. O projeto utilizou SQLite para armazenamento de dados e a biblioteca Flask para dados fictícios. O frontend foi desenvolvido com HTML, CSS e JavaScript.",
+      tags: ["Python", "Flask", "HTML", "CSS", "JavaScript", "SQLite", "Claude", "Ollama", "Llama", "Nemo Guardrails", "Qwen", "LLM", "Prompt Injection", "Visual Studio Code"],
+      repo: null,
+      imagem: null,
+      video: "./Imagens/projeto_tcc.mp4",
+    },
+
+    {
+      ano: "2026",
       titulo: "Projeto de Startup Lasanha Tracket",
       descricao: "Site de venda, compra e aluguel de carros antigos. Responsável pela construção do frontend e na assistência do backend, o projeto foi desenvolvido primeiramente na plataforma Lovable e depois modificada e aprimorada no Visual Studio Code junto a criação do backend.",
       tags: ["Python", "Typescript", "React", "Django Rest Framework", "SQLite", "Cloudflare", "Lovable", "Claude", "Visual Studio Code"],
-      repo: "https://lasanha-tracker.vanessasml-nascimento.workers.dev/",
+      repo: "https://lasanha-tracker.vanessasml-nascimento.workers.dev/", 
       imagem: null,
       video: "./Imagens/VID-20260605-WA0005.mp4",
     },
